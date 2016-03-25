@@ -18,6 +18,7 @@ packages
 * logexprctl : A program to send control message to logExpress daemon
 * logexpressd : logExpress daemon
 * logexprlibJ : library to support API based on JAVA
-* logexprlibC : library to support API based on C
-* logexprlibCpp : library to support API based on C++
-* resource
+* logexprlibC : library to support API based on C (TBD)
+* logexprlibCpp : library to support API based on C++ (TBD)
+* resource : A set of Examples to make configuration file
+* Tests : A set of test programs (T
