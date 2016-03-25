@@ -15,9 +15,9 @@ Develop Env. for logexpressd
 @$ sudo apt-get install libgtk2.0-dev@
 
 packages
-* logexprctl
-* logexpressd
-* logexprlibJ
-* logexprlibC
-* logexprlibCpp
+* logexprctl : A program to send control message to logExpress daemon
+* logexpressd : logExpress daemon
+* logexprlibJ : library to support API based on JAVA
+* logexprlibC : library to support API based on C
+* logexprlibCpp : library to support API based on C++
 * resource
