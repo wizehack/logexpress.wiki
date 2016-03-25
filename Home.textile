@@ -21,4 +21,4 @@ packages
 * logexprlibC : library to support API based on C (TBD)
 * logexprlibCpp : library to support API based on C++ (TBD)
 * resource : A set of Examples to make configuration file
-* Tests : A set of test programs (T
+* Tests : A set of test programs (TBD)
