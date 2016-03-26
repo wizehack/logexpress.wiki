@@ -25,6 +25,6 @@ packages
 
 How to Build
 * logexprctl
-@/logexprctl$ ./make @
-@/logexprctl$ ls @
+@/logexprctl$ ./make@
+@/logexprctl$ ls@
 @bin  create_syscope  make  src@
