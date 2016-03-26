@@ -34,3 +34,9 @@ How to Build
 @/logexpressd/build$ cmake ..@
 @/logexpressd/build$ make@
 
+How to start logexpressd
+@logexpress/logexpressd/build/bin$ ./logexpress -c ../../../resource/default.conf@
+
+
+How to synchronize log
+@logexprctl/bin$ ./logexprctl -m sync -p 1200@
