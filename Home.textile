@@ -22,3 +22,9 @@ packages
 * logexprlibCpp : library to support API based on C++ (TBD)
 * resource : A set of Examples to make configuration file
 * Tests : A set of test programs (TBD)
+
+How to Build
+* logexprctl
+@/logexprctl$ ./make @
+@/logexprctl$ ls @
+@bin  create_syscope  make  src@
