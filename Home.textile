@@ -25,6 +25,7 @@ packages
 
 How to Build
 * logexprctl
+@/logexprctl$ mkdir bin@
 @/logexprctl$ ./make@
 
 * logexpressd
