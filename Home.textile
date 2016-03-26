@@ -26,5 +26,9 @@ packages
 How to Build
 * logexprctl
 @/logexprctl$ ./make@
-@/logexprctl$ ls@
-@bin  create_syscope  make  src@
+
+* logexpressd
+@/logexpressd$ mkdir build@
+@/logexpressd$ cd build@
+@/logexpressd/build$ cmake ..@
+@/logexpressd/build$ make@
