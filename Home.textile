@@ -32,6 +32,7 @@ How to Build
 @/logexpressd$ mkdir build@
 @/logexpressd$ cd build@
 @/logexpressd/build$ cmake ..@
+@/logexpressd/build$ export LD_LIBRARY_PATH=/usr/local/lib/@
 @/logexpressd/build$ make@
 
 How to start logexpressd
