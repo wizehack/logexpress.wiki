@@ -1,0 +1,17 @@
+Configure logexpressd
+logexpress/resource/default.conf
+
+{
+    "conf" : {
+        "log_port" : 1234,
+        "control_port" : 1200,
+        "log_priority" : "debug",
+        "export_period" : 5,
+        "max_log_buffer_size" : 4,   
+        "mapping" :  [
+        {"process_log_id" : "ChatServer", "log_file_id" : "b2", "log_file_path" : "/mypath/logexprTest/b2"},
+        {"process_log_id" : "ChatClient", "log_file_id" : "b2", "log_file_path" : "/mypath/logexprTest/b2"},
+        {"process_log_id" : "ChatApplet", "log_file_id" : "b2", "log_file_path" : "/mypath/logexprTest/b2"},
+        ]
+    }
+}
