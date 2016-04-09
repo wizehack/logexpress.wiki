@@ -1,6 +1,6 @@
-Configure logexpressd
+Configure logexpressd <br>
 logexpress/resource/default.conf
-
+<pre>
 {
     "conf" : {
         "log_port" : 1234,
@@ -15,3 +15,4 @@ logexpress/resource/default.conf
         ]
     }
 }
+</pre>
